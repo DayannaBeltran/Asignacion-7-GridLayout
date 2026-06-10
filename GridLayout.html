@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GridLayout</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        height:100vh;
+        padding:10px;
+        background:#e5e7eb;
+    }
+
+    .container{
+        height:100%;
+        display:grid;
+        gap:10px;
+
+        grid-template-columns: 1fr 3fr;
+        grid-template-rows: 80px 80px 1fr 1fr 80px;
+
+        grid-template-areas:
+        "header header"
+        "nav nav"
+        "aside content"
+        "aside section"
+        "footer footer";
+    }
+
+    .header{
+        grid-area:header;
+        background:#e44f9c;
+    }
+
+    .nav{
+        grid-area:nav;
+        background:#E5097F;
+    }
+
+    .aside{
+        grid-area:aside;
+        background:#8B1E4B;
+    }
+
+    .content{
+        grid-area:content;
+        background:#3A0A24;
+    }
+
+    .section{
+        grid-area:section;
+        background:#F568B5;
+    }
+
+    .footer{
+        grid-area:footer;
+        background:#FFA1EF;
+    }
+
+    .item{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        color:white;
+        font-size:2rem;
+        font-family:Arial, sans-serif;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <header class="header item">Header</header>
+    <nav class="nav item">Navigation</nav>
+    <aside class="aside item">Aside</aside>
+    <main class="content item">Content</main>
+    <section class="section item">Section</section>
+    <footer class="footer item">Footer</footer>
+</div>
+
+
+</body>
+</html>
